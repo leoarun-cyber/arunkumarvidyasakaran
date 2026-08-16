@@ -12,4 +12,8 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // Outside Lovable (e.g. Netlify CI) target Netlify: static assets + prerendered
+  // HTML go to dist/, and the SSR handler is emitted to .netlify/functions-internal.
+  // Inside a Lovable build LOVABLE_NITRO_PRESET keeps precedence, so this is a no-op there.
+  nitro: { preset: "netlify" },
 });
