@@ -31,6 +31,10 @@ export const Route = createFileRoute("/")({
         content:
           "Learning journey, skills, achievements and contact details of a B.Tech IT student focused on cybersecurity.",
       },
+      {
+        name: "google-site-verification",
+        content: "ss0ZK04BQGq11c9WGFrs0li_HdNexnDT-lzdf17ZjUk",
+      },
     ],
   }),
   component: Index,
