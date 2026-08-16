@@ -11,10 +11,9 @@ export default defineConfig({
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
-    // Prerender routes to static HTML so hosts serving plain files (e.g. Netlify)
-    // get a real index.html in the output directory.
-    prerender: { enabled: true, crawlLinks: true },
-    pages: [{ path: "/", prerender: { enabled: true } }],
   },
+  // Outside Lovable (e.g. Netlify CI) target Netlify: static assets + prerendered
+  // HTML go to dist/, and the SSR handler is emitted to .netlify/functions-internal.
+  // Inside a Lovable build LOVABLE_NITRO_PRESET keeps precedence, so this is a no-op there.
+  nitro: { preset: "netlify" },
 });
-
