@@ -160,7 +160,7 @@ function Index() {
                 <img
                   src={profile}
                   alt="Portrait of Arunkumar Vidyasakaran"
-                  width={1024}
+                  width={873}
                   height={1280}
                   className="h-full w-full object-cover"
                 />
