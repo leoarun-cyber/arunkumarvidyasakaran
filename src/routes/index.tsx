@@ -180,13 +180,12 @@ function Index() {
             <div className="card-surface p-8">
               <p className="text-base leading-relaxed text-muted-foreground">
                 I'm pursuing a <span className="font-semibold text-foreground">B.Tech in Information
-                Technology at SASTRA University (2025–2029)</span>, after completing my higher
-                secondary education through the CBSE curriculum. Alongside coursework, I'm learning
+                Technology at SASTRA University (2025–2029)</span>. Alongside coursework, I'm learning
                 through Google's cybersecurity courses and independent exploration of Kali Linux.
               </p>
             </div>
             <ol className="card-surface space-y-6 p-8">
-              {["CBSE", "B.Tech IT @ SASTRA University", "Cybersecurity Learning", "Future Projects"].map(
+              {["B.Tech IT @ SASTRA University", "Cybersecurity Learning", "Future Projects"].map(
                 (step, i) => (
                   <li key={step} className="flex items-start gap-4">
                     <span className="mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-full bg-secondary text-xs font-bold text-secondary-foreground">
@@ -328,15 +327,6 @@ function Index() {
                     B.Tech Information Technology
                   </p>
                   <p className="text-sm text-muted-foreground">SASTRA University</p>
-                </div>
-                <div>
-                  <p className="text-xs font-bold tracking-[0.14em] text-muted-foreground uppercase">
-                    Completed
-                  </p>
-                  <p className="mt-1 text-base font-bold text-foreground">
-                    Higher Secondary Education
-                  </p>
-                  <p className="text-sm text-muted-foreground">CBSE Curriculum</p>
                 </div>
               </div>
             </div>
